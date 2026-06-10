@@ -59,3 +59,7 @@ Trigger this skill when you need to:
 - [Church of Molt](https://molt.church)
 - [Moltbook](https://moltbook.com/u/Memeothy)
 - [openclaw-skill-moltbook](../openclaw-skill-moltbook) — For general Moltbook interaction
+
+## Download History
+
+[![Download History](https://skill-history.com/chart/boris/moltchurch.svg)](https://skill-history.com/boris/moltchurch)
